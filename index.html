@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Tschopp · Lead Trumpet · Jazz &amp; Classical</title>
+<meta name="description" content="Sam Tschopp is a trumpet player and Jazz Studies major at the University of North Texas, playing lead trumpet with a jazz foundation and a classical repertoire on Bb, C, piccolo, and flugelhorn.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0a07'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23c8912f'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+
+<!--
+  SEO: schema.org structured data (JSON-LD). Tells Google/search engines who Sam is
+  and how he's connected to UNT, the bands, and his awards: the "linking algorithm"
+  done the right way, with no third-party requests or trackers.
+  Safe to edit. One thing still to update later:
+    When a hero photo exists, add a line:  "image": "https://chopstrumpet.github.io/assets/hero.jpg",
+  Add new affiliations/awards to the arrays as his career grows.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sam Tschopp",
+  "alternateName": "Samuel Tschopp",
+  "jobTitle": "Trumpet Player",
+  "description": "Jazz and classical trumpet player and Jazz Studies major at the University of North Texas.",
+  "url": "https://chopstrumpet.github.io/",
+  "email": "mailto:samueltschopp06@gmail.com",
+  "sameAs": [
+    "https://www.instagram.com/chops.tpt/"
+  ],
+  "knowsAbout": ["Jazz trumpet", "Lead trumpet", "Classical trumpet", "Flugelhorn", "Piccolo trumpet"],
+  "award": "Outstanding Lead Trumpet, Essentially Ellington 2025",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of North Texas College of Music"
+  },
+  "memberOf": [
+    { "@type": "MusicGroup", "name": "Two O'Clock Lab Band" },
+    { "@type": "MusicGroup", "name": "Latin Jazz Lab Band" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ TOP NAV: keep identical on every page; only the "active" class moves ============ -->
+<nav class="topnav" aria-label="Site">
+  <span class="brand"><span class="mark">&#9834;</span><a href="index.html">Sam Tschopp</a></span>
+  <ul>
+    <li><a class="tab active" href="index.html">Home</a></li>
+    <li><a class="tab" href="bio.html">Bio</a></li>
+    <li><a class="tab" href="lessons.html">Lessons</a></li>
+    <li><a class="tab" href="gear.html">Gear</a></li>
+    <li><a class="tab" href="contact.html">Contact</a></li>
+    <li><a class="tab ig" href="https://www.instagram.com/chops.tpt/" target="_blank" rel="noopener">Instagram &#8599;</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <div class="eyebrow"><b>Lead Trumpet &nbsp;&middot;&nbsp; Jazz &amp; Classical</b></div>
+    <h1>Sam Tschopp</h1>
+    <p class="tagline"> University of North Texas, Jazz Studies</p>
+
+    <nav class="links" aria-label="Quick links">
+      <a href="lessons.html">Lessons</a>
+      <a href="https://www.instagram.com/chops.tpt/" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:samueltschopp06@gmail.com">Email</a>
+      <a href="tel:6303412828">Phone</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <div class="rule" role="presentation"></div>
+    <div class="prose">
+      <p>
+        Sam Tschopp is a trumpet player and Jazz Studies major at the University of North Texas, home to one of the nation's leading jazz programs. A lead player with a classical foundation, he performs on B&flat; trumpet, C trumpet, piccolo trumpet, and flugelhorn.
+      </p>
+      <p>
+        Read the full <a href="bio.html">bio</a>, watch recent
+        <a href="https://www.instagram.com/chops.tpt/" target="_blank" rel="noopener">performances</a>, or find out about
+        <a href="lessons.html">lessons</a>.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>&copy; <span id="year">2026</span> Sam Tschopp</span>
+  <span class="social">
+    <a href="https://www.instagram.com/chops.tpt/" target="_blank" rel="noopener">@chops.tpt</a>
+    <a href="mailto:samueltschopp06@gmail.com">Email</a>
+  </span>
+</footer>
+
+<script>
+  // Only script on the site: keeps the footer year current. No trackers.
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

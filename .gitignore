@@ -1,0 +1,41 @@
+# ============================================================================
+# PUBLISH ALLOWLIST: leak-proof by design.
+#
+# This IGNORES EVERYTHING by default, then un-ignores ONLY the files that make
+# up the public website. Anything not explicitly listed below (every notes,
+# draft, research, or reference file, whether it exists now or gets added
+# later) stays LOCAL and can never be committed or published by accident.
+#
+# To publish a NEW file on the site, add a matching "!/filename" line below.
+# ============================================================================
+
+# --- Ignore everything at the repo root by default ---
+/*
+
+# --- Un-ignore ONLY the website files (these are what publish) ---
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/bio.html
+!/lessons.html
+!/gear.html
+!/contact.html
+!/styles.css
+!/assets/
+!/README.md
+
+# --- Future site files: uncomment ONLY if you add them ---
+#!/CNAME        (only if you attach a custom domain later)
+
+# ----------------------------------------------------------------------------
+# Deliberately LOCAL-ONLY (already covered by the "ignore everything" rule
+# above; listed here only so it's obvious these must NEVER publish):
+#   CONTENT-NOTES.md
+#   QUESTIONS-FOR-SAM.md
+#   planning/   -> trumpet-website.md, website-implementation-prompt.md,
+#                  sam-tschopp-web-research.md
+#   archive/    -> snapshot of the earlier full-redesign version (kept just in case)
+#   media.html  -> removed from publishing (was already unlinked from nav); kept
+#                  locally in case it's wanted again, see CONTENT-NOTES.md
+#   ...and any other .md / .txt / notes file you drop in this folder.
+# ----------------------------------------------------------------------------
