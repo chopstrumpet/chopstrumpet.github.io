@@ -206,13 +206,6 @@ h2 {
   font-size: clamp(24px, 4vw, 30px); display: inline-block;
 }
 
-/* Glowing brass rule under headings (the "after-hours" version of a saber) 
-.rule {
-  height: 3px; width: 100%; margin: 14px 0 30px; border-radius: 2px;
-  background: linear-gradient(90deg, var(--brass) 0, var(--brass) 120px, var(--brass-dim) 200px, transparent 340px);
-  box-shadow: 0 0 14px rgba(200, 145, 47, 0.4);
-} */
-
 /* Short brass tick that sits under a heading (the <div class="rule">) */
 .rule {
   width: 104px; height: 4px; margin: 10px 0 20px;
